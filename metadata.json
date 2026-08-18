@@ -1,0 +1,6 @@
+{
+  "name": "BRICS DPI Pulse - Infrastructure & Citizen Alignment Platform",
+  "description": "AI-powered Digital Public Infrastructure (DPI) platform for BRICS+ nations to consolidate multilingual citizen feedback, pinpoint infrastructure gaps, align national budgets, and track real-world public spending impact.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
